@@ -3,7 +3,7 @@
 자동차보험 데이터로 **순보험료 추정 → 2026 보험료 예측 → 요율요소 선정(F검정) → 상대도·현실 반영 조정 → Off-Balance → 보험료 계산기**까지
 요율 산출 전 과정을 구현한 프로젝트. 금융데이터 분석 수업 팀 프로젝트 (4인, 조장)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/aa783f9aaedb832ea5c40108bda37bb2)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/Risk-d9083f9aaedb83feb32581446bbec0a2)**
 
 **발표 자료 · 보험료 계산기 → [Google Drive](https://drive.google.com/drive/folders/1TKScYbxVVjkSHUW2khA6eRlbYM-OzTjU)**
 
